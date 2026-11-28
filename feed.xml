@@ -5,13 +5,33 @@
     <link>https://daskas-welt.github.io/</link>
     <description>Places, books, films and things Andreas Daskalopoulos finds worth sharing.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 17 Nov 2026 18:47:23 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 10:07:28 GMT</lastBuildDate>
     <atom:link href="https://daskas-welt.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://daskas-welt.github.io/img/header.jpeg</url>
       <title>Andreas Daskalopoulos — Booze that matters!</title>
       <link>https://daskas-welt.github.io/</link>
     </image>
+    <item>
+      <title>Εκλογές στην Ισπανία</title>
+      <link>https://daskas-welt.github.io/#ekloges-ispania</link>
+      <guid isPermaLink="false">https://daskas-welt.github.io/post/ekloges-ispania</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><em>Αφίσες του PSOE</em></p>
+<p>Στην Ισπανία η προεκλογική περίοδος γεμίζει τους δρόμους με αφίσες. Εδώ ο Πέδρο Σάντσεθ χαμογελά μπροστά στο πλήθος, δίπλα στο σύνθημα «La fuerza de la gente», η δύναμη του λαού. Λίγοι πολιτικοί διχάζουν τόσο έντονα: για πολλούς είναι ο χειρότερος πρωθυπουργός που είχε η χώρα. Στους αριθμούς, πάντως, η οκταετία του έχει και την άλλη όψη: η Ισπανία αναπτύσσεται ταχύτερα από κάθε άλλη μεγάλη χώρα της Ευρωζώνης, δημιουργήθηκαν πάνω από 3 εκατομμύρια θέσεις εργασίας και ο κατώτατος μισθός ανέβηκε πάνω από 60%.</p>
+<p><img src="https://daskas-welt.github.io/img/thumbs/spain_elections.jpg" alt="Εκλογές στην Ισπανία" /></p>
+<p><a href="https://el.wikipedia.org/wiki/%CE%A0%CE%AD%CE%B4%CF%81%CE%BF_%CE%A3%CE%AC%CE%BD%CF%84%CF%83%CE%B5%CE%B8">Read more</a></p>]]></description>
+    </item>
+    <item>
+      <title>Σεγκόβια</title>
+      <link>https://daskas-welt.github.io/#segovia</link>
+      <guid isPermaLink="false">https://daskas-welt.github.io/post/segovia</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><em>Καστίλη και Λεόν</em></p>
+<p>Το ρωμαϊκό υδραγωγείο της Σεγκόβιας είναι από τα καλύτερα διατηρημένα της Ισπανίας. Χτίστηκε τον 1ο αιώνα μ.Χ. από ογκόλιθους γρανίτη, χωρίς κανένα συνδετικό υλικό, και τα 167 τόξα του φτάνουν τα 28 μέτρα ύψος στην Plaza del Azoguejo. Γύρω του απλώνεται η παλιά πόλη, με τον καθεδρικό ναό και το Αλκάθαρ πάνω στον βράχο.</p>
+<p><img src="https://daskas-welt.github.io/img/thumbs/segovia.jpg" alt="Σεγκόβια" /></p>
+<p><a href="https://el.wikipedia.org/wiki/%CE%A3%CE%B5%CE%B3%CE%BA%CF%8C%CE%B2%CE%B9%CE%B1">Read more</a></p>]]></description>
+    </item>
     <item>
       <title>Ύδρα</title>
       <link>https://daskas-welt.github.io/#ydra</link>
@@ -163,25 +183,6 @@
 <p>Ένα πολύ ελαφρύ και όμορφο λειτουργικό σύστημα βασισμένο στο Arch Linux. Το εγκατέστησα σε τρία Lenovo Thinkpad!</p>
 <p><img src="https://daskas-welt.github.io/img/thumbs/omarchy.jpg" alt="Omarchy" /></p>
 <p><a href="https://omarchy.org/">Read more</a></p>]]></description>
-    </item>
-    <item>
-      <title>Βαρδούσια Όρη</title>
-      <link>https://daskas-welt.github.io/#vardoysia-ori</link>
-      <guid isPermaLink="false">https://daskas-welt.github.io/post/vardoysia-ori</guid>
-      <description><![CDATA[<p><em>Θέα από την πλατεία της Αρτοτίνας</em></p>
-<p>Διακρίνονται οι δυτικές κορυφές των Βαρδουσίων, Χωμίριανη, Αλογόραχη και Σούφλες.</p>
-<p><img src="https://daskas-welt.github.io/img/thumbs/vardousia.jpg" alt="Βαρδούσια Όρη" /></p>
-<p><a href="https://www.travel.gr/experiences/adventures/anavasi-sta-vardoysia-ori-mia-monadiki/">Read more</a></p>]]></description>
-    </item>
-    <item>
-      <title>Ιστορία</title>
-      <link>https://daskas-welt.github.io/#istoria</link>
-      <guid isPermaLink="false">https://daskas-welt.github.io/post/istoria</guid>
-      <description><![CDATA[<p><em>Τρεις συνοπτικές ιστορίες για τις μεγάλες δυνάμεις</em></p>
-<p>* Paul Boyer - Θυράθεν: Ιστορία των Ηνωμένων Πολιτειών - Μια σύντομη εισαγωγή</p>
-<p>* Linda Jaivin - Σύντομη ιστορία της Κίνας</p>
-<p>* Mark Galeotti - Μικρή ιστορία της Ρωσίας από τον Πούτιν</p>
-<p><img src="https://daskas-welt.github.io/img/thumbs/USA.jpg" alt="Ιστορία" /></p>]]></description>
     </item>
   </channel>
 </rss>
