@@ -5,13 +5,23 @@
     <link>https://daskas-welt.github.io/</link>
     <description>Places, books, films and things Andreas Daskalopoulos finds worth sharing.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 10:07:28 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 10:41:34 GMT</lastBuildDate>
     <atom:link href="https://daskas-welt.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://daskas-welt.github.io/img/header.jpeg</url>
       <title>Andreas Daskalopoulos — Booze that matters!</title>
       <link>https://daskas-welt.github.io/</link>
     </image>
+    <item>
+      <title>Ρεάλ και Ατλέτικο</title>
+      <link>https://daskas-welt.github.io/#real-atletiko</link>
+      <guid isPermaLink="false">https://daskas-welt.github.io/post/real-atletiko</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><em>Το ντέρμπι της Μαδρίτης</em></p>
+<p>Η επιγραφή «Club Atlético de Madrid» μαζί με το παλιό πάνελ των παικτών κρατούν ζωντανή την ιστορία του συλλόγου — της αυθεντικής ομάδας του λαού, της γειτονιάς και των ερυθρόλευκων ριγών. Στον αντίποδα, η Ρεάλ απέκτησε τον βασιλικό της τίτλο το 1920 διά χειρός Αλφόνσου ΙΓ΄, αναδείχθηκε από τη FIFA ως ο κορυφαίος σύλλογος του 20ού αιώνα το 2000, ενώ κατά την περίοδο του Φράνκο ταυτίστηκε με το καθεστώς. Κάθε φορά που διεξάγεται το ντέρμπι της Μαδρίτης, αυτή η βαθιά αντίθεση βγαίνει αναπόφευκτα στην επιφάνεια.</p>
+<p><img src="https://daskas-welt.github.io/img/thumbs/atletico_madrid.jpg" alt="Ρεάλ και Ατλέτικο" /></p>
+<p><a href="https://el.wikipedia.org/wiki/%CE%91%CF%84%CE%BB%CE%AD%CF%84%CE%B9%CE%BA%CE%BF_%CE%9C%CE%B1%CE%B4%CF%81%CE%AF%CF%84%CE%B7%CF%82">Read more</a></p>]]></description>
+    </item>
     <item>
       <title>Εκλογές στην Ισπανία</title>
       <link>https://daskas-welt.github.io/#ekloges-ispania</link>
@@ -174,15 +184,6 @@
 <p>Μια αγωνιώδης μεταφορά των μυθιστορημάτων του Hugh Howey για τους κατοίκους ενός σφραγισμένου υπόγειου σιλό. Και οι δύο σεζόν προσφέρουν μυστήριο, πολιτική ίντριγκα και δυνατές ερμηνείες.</p>
 <p><img src="https://daskas-welt.github.io/img/thumbs/silo.jpg" alt="Silo" /></p>
 <p><a href="https://en.wikipedia.org/wiki/Silo_(TV_series)">Read more</a></p>]]></description>
-    </item>
-    <item>
-      <title>Omarchy</title>
-      <link>https://daskas-welt.github.io/#omarchy</link>
-      <guid isPermaLink="false">https://daskas-welt.github.io/post/omarchy</guid>
-      <description><![CDATA[<p><em>Μια μινιμαλιστική, γρήγορη και όμορφη εμπειρία Linux</em></p>
-<p>Ένα πολύ ελαφρύ και όμορφο λειτουργικό σύστημα βασισμένο στο Arch Linux. Το εγκατέστησα σε τρία Lenovo Thinkpad!</p>
-<p><img src="https://daskas-welt.github.io/img/thumbs/omarchy.jpg" alt="Omarchy" /></p>
-<p><a href="https://omarchy.org/">Read more</a></p>]]></description>
     </item>
   </channel>
 </rss>
